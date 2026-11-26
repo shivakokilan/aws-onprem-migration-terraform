@@ -1,5 +1,5 @@
 # On-Premises to AWS Enterprise Workload Migration & DR (Terraform)
-
+[![Terraform CI Validation](https://github.com/shivakokilan/aws-onprem-migration-terraform/actions/workflows/terraform-validate.yml/badge.svg)](https://github.com/shivakokilan/aws-onprem-migration-terraform/actions/workflows/terraform-validate.yml)
 End-to-end Infrastructure as Code (IaC) and runbook template for migrating legacy on-premises workloads (VMware/Windows Server & ERP databases) to AWS using **AWS Application Migration Service (MGN)**, **AWS Database Migration Service (DMS)**, and **Amazon FSx**, with zero-downtime cutover guardrails.
 
 ## Migration Architecture & Cutover Flow
